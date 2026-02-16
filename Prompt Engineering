@@ -1,6 +1,6 @@
 # Prompt
 messages = [
-    {"role": "user", "content": "Create "}
+    {"role": "user", "content": "Create a joke "}
 ]
 
 # Generate the output
