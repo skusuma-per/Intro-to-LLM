@@ -1,0 +1,8 @@
+# Prompt
+messages = [
+    {"role": "user", "content": "Create "}
+]
+
+# Generate the output
+output = pipe(messages)
+print(output[0]["generated_text"])
